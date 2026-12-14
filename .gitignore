@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+p.out
+# models / data (large, not versioned)
+models/
+data/
+*.pt
+*.onnx
+*.engine
+*.plan
+*.calib.cache
+outputs/benchmark/tegrastats.log
+outputs/*_log.txt

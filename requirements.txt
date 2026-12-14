@@ -1,0 +1,11 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+opencv-python>=4.8   # Jetson: use the JetPack OpenCV build instead
+pytest>=7
+# optional
+# rasterio            # GeoTIFF DEM loading (SRTM / Copernicus GLO-30)
+# onnxruntime         # ONNX backend for CPU/GPU comparison
+# ultralytics         # ONNX export + mAP evaluation of engines
+# Jetson only (JetPack provides tensorrt):
+# pycuda
