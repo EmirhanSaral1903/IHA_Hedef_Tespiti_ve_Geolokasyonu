@@ -148,3 +148,7 @@ Notlar:
 * Aynı hedefin ardışık karelerden füzyonu yok; dikkat: yönelim ve boresight hataları
   kareler arasında **ilintilidir**, ortalamakla küçülmez.
 * Jetson gecikme ve INT8 mAP sonuçları henüz cihazda ölçülmedi (yukarıdaki tablo).
+
+## Lisans
+
+Kod [MIT](LICENSE) lisansıyla dağıtılır. Üçüncü taraf veri setleri ve kütüphaneler kendi lisanslarına tabidir.
